@@ -1,1 +1,3 @@
 pingboard/
+mysql/secrets.yml
+mysql/configMap.yml
